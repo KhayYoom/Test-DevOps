@@ -1,1 +1,13 @@
-xyz
+name: "Test"
+on:
+  push:
+    branches: [ main ]
+jobs:
+  test:
+    name: "Test first workflow"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout code"
+        uses: actions/checkout@v4
+      - name: "run tests"
+        run: echo "Tests passed!"
